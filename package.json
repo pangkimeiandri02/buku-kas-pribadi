@@ -1,0 +1,19 @@
+{
+  "name": "buku-kas-pribadi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi buku kas pribadi offline untuk Android menggunakan Capacitor",
+  "scripts": {
+    "build": "node -e \"console.log('Static app: www/')\"",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/preferences": "^7.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

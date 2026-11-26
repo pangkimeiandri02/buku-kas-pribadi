@@ -1,0 +1,11 @@
+{
+  "appId": "id.pangki.bukaskas",
+  "appName": "Buku Kas Pribadi",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "Preferences": {
+      "group": "BukuKasPribadi"
+    }
+  }
+}
